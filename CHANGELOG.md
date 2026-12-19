@@ -13,7 +13,7 @@ Which series moves, and by how much: a change to the meaning of an existing inst
 
 ## v1.4.3 (2026-11-26)
 
-Final release: the archived edition. On Michael Paik's ruling of 26 November 2026, recorded in [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md): the repository is archived in place as a dated edition and receives no corrections after this release. Prepared with Claude, approved by Michael Paik.
+Final release: the archived edition. On Michael Paik's ruling of 26 November 2026, recorded in [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md): the repository is archived in place as a dated edition and receives no corrections after this release.
 
 - **README:** the archive banner under the title, with the edition date, the version to cite and where the maintained work is. Each acceptance line reads "Last test"; the status it states is unchanged, and no known defect is removed. The line says where the run record and the transcripts are and that they are frozen at this tag.
 - Nothing is removed, renamed or moved, and every other file is unchanged byte for byte.
@@ -21,7 +21,7 @@ Final release: the archived edition. On Michael Paik's ruling of 26 November 202
 
 ## v1.4.2 (2026-11-26)
 
-Patch release. Two doctrine corrections in the README's section on the three doctrines. Account review of 10 November 2026, High findings, accepted by Michael Paik that day (`account-maintenance/reviews/2026-11-10/Recommended_Rulings_Account_v0.2.md`); worked ahead of the repository's rotation slot on his ruling of 26 November 2026. Prepared with Claude, approved by Michael Paik.
+Patch release. Two doctrine corrections in the README's section on the three doctrines. Account review of 10 November 2026, High findings, accepted by Michael Paik that day (`account-maintenance/reviews/2026-11-10/Recommended_Rulings_Account_v0.2.md`); worked ahead of the repository's rotation slot on his ruling of 26 November 2026.
 
 - **Slow AI is not stated as a speed** (CSV row 888, ruling #53). The README said "The discipline of running at the speed of human verification presupposes that someone has defined what verification must establish." DOCTRINE.md section 1 states the doctrine as a precondition, not a speed limit; v1.3.2 removed the same framing from `00-quick-start.md` and missed this sentence. It now reads as a precondition: work is not relied on until it has been verified.
 - **The five authorizer conditions in the section 8 list form** (CSV row 889, ruling #54). The README listed them in lower case with "and"; it now carries the list form verbatim (Knowledge, Evidence, Authority, Time, Permission), as `04-choice-architecture.md` and `07-the-confirmation.md` have since v1.3.2.
@@ -29,7 +29,7 @@ Patch release. Two doctrine corrections in the README's section on the three doc
 
 ## v1.4.1 (2026-11-09)
 
-Patch release. Train D of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+Patch release. Train D of the improvement rotation (review of 24 October 2026).
 
 - README, License: one line points to `rolldabones/LICENSING.md` (v1.0.0, new), which states once what the account's two licenses permit, that a Client's use in its own operations may fall outside NonCommercial, how to ask and why the two licenses do not mix.
 - **Governing versions re-verified and re-pinned.** Slow AI Kitchen v3.3.2 to v3.3.7 (no step, gate, tier or role changed: the releases between restated two doctrine lists in a module, took review labels out of amendment notes, linked the Primer's contents, recorded what continued after a stop on the service receipt and pointed the License section to LICENSING.md, read from the Kitchen's CHANGELOG entries v3.3.3 to v3.3.7), DOCTRINE.md v1.2.1 to v1.2.3 (no doctrine added, renamed or varied; v1.2.3 records a register, not a short form), ECOSYSTEM.md v2.1.9 to v2.3.0 (this repository still Layer 1; the protocol now logs changes in HISTORY.md, which asks nothing new of this repository), GRC Workbook v4.3.6 to v4.3.7 and Risk-Informed Decision Making Prompt v1.7.2 to v1.7.3 (each a License-section pointer, train D; no module, assumption or routing changed). The Kitchen pin is carried into the tier table's statement and both templates' "Kitchen version applied" field, which `tools/check_release.py` reads, and their mastheads and Instrument version fields name v1.4.1.
@@ -37,7 +37,7 @@ Patch release. Train D of the improvement rotation (review of 24 October 2026). 
 
 ## v1.4.0 (2026-11-04)
 
-Minor release. A completion of the confirmation protocol, on Michael Paik's ruling of 4 November 2026. Prepared with Claude, approved by Michael Paik.
+Minor release. A completion of the confirmation protocol, on Michael Paik's ruling of 4 November 2026.
 
 - **`07-the-confirmation.md` v1.4.0, protocol step 2.** Work a tool or agent did outside the conversation is confirmed from the system that owns the state, never from the agent's own report; a second model reading only that report is a second opinion, not evidence; a report that reads stronger than the record is traced to its first promotion, the earliest step at which the claimed state outran the evidence; a source the definition names that the system could not reach is recorded as a refusal naming the missing access, not as a confirmation of a substitute. The three lawful outcomes are unchanged.
 - **`SOURCES.md` v1.4.0.** One row under 07 for the claim, sourced to Advani (2026), arXiv:2606.09863, at Supported, partial, with the occasion credited to Nate B. Jones's public video and subscriber post of 7 August 2026; no members-only page is cited. The first-promotion vocabulary is his.
@@ -45,7 +45,7 @@ Minor release. A completion of the confirmation protocol, on Michael Paik's ruli
 
 ## v1.3.2 (2026-11-02)
 
-Patch release. Train B of the improvement rotation (review of 24 October 2026, reader report 06). Prepared with Claude, approved by Michael Paik.
+Patch release. Train B of the improvement rotation (review of 24 October 2026, reader report 06).
 
 - **Governing versions re-verified and re-pinned.** Slow AI Kitchen v3.0.1 to v3.3.2 (no step, gate, tier or role changed since v3.0.1; the releases between added derivation modules and corrected sources), DOCTRINE.md v1.2.0 to v1.2.1 (no doctrine added, renamed or varied), ECOSYSTEM.md v1.7.28 to v2.1.9 (this repository still Layer 1; the maintenance protocol reworded, not changed in what it asks of this repository), GRC Workbook v4.3.2 to v4.3.6 (Module 10 keeps the five conditions and gains an instrument record; the Module 11 evidence pack unchanged), Risk-Informed Decision Making Prompt v1.6.0 to v1.7.2 (A2, A5, A6, the Bias Check and the uncertainty routing unchanged; only limb (b) of the high-uncertainty test changed, which this repository does not use). The tier-table paragraph and both templates' "Kitchen version applied" fields name v3.3.2, as `tools/check_release.py` requires.
 - **Doctrine wording.** `00-quick-start.md` no longer states Slow AI as a speed ("no further than you can verify" in place of "at the speed you can verify"; DOCTRINE.md section 1: a precondition, not a speed limit). `04-choice-architecture.md` and `07-the-confirmation.md` list the five authorizer conditions in the section 8 list form.
@@ -54,11 +54,11 @@ Patch release. Train B of the improvement rotation (review of 24 October 2026, r
 
 ## v1.3.1 (2026-10-26)
 
-Patch release. Acceptance restated as a tolerance: the tests file is now read under the account rule, [ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), names its critical cases and records the instrument's status under that rule (not accepted: critical case IR-09 failed); the README carries the same status below its masthead. No rule in the instrument changed and no run was made; the edits are to the test record and the front door. Train A of the whole-account review of 24 October 2026 (KST); prepared with Claude, approved by Michael Paik.
+Patch release. Acceptance restated as a tolerance: the tests file is now read under the account rule, [ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), names its critical cases and records the instrument's status under that rule (not accepted: critical case IR-09 failed); the README carries the same status below its masthead. No rule in the instrument changed and no run was made; the edits are to the test record and the front door. Train A of the whole-account review of 24 October 2026 (KST).
 
 ## v1.3.0 (2026-10-20)
 
-Review fixes. Independent review of 20 October 2026; changes made with Claude, approved by Michael Paik. Minor, because the Confirmation Record template gains a field (Service Record) and the Tier 1 requirement adds Section F for selection tasks; no field is removed or redefined. No change to the Interrogator prompt below its horizontal rule.
+Review fixes. Independent review of 20 October 2026. Minor, because the Confirmation Record template gains a field (Service Record) and the Tier 1 requirement adds Section F for selection tasks; no field is removed or redefined. No change to the Interrogator prompt below its horizontal rule.
 
 - **Kitchen pin re-verified and moved** from v2.11.0 to v3.0.1 (2026-10-20, KST), read on 20 October 2026 at the parts the pin names. Gate 1, the Gate 6 and Gate 7 rules, the three risk tiers, the Tier Application Map and the task roles table are unchanged; the Step 8 evidence note moved to Karpathy's Kitchen with the rule unchanged. One change touches the task roles: since v2.12.0 the Owner is named in the task brief at Step 1 and confirmed at Step 6 (Gate 5). This repository's instruments already name the Owner when the definition is written. Both templates' "Kitchen version applied" field moves with the pin, so both carry companion masthead and Instrument version v1.3.0 (DOD-06).
 - **Gate 5 placed.** The README's Final Liability paragraph now says that the Kitchen's Gate 5 is an earlier, different act (it confirms the Owner before the work is built) and that liability attaches when that Owner confirms the work at Gates 6 and 7 (DOD-27).
